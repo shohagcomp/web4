@@ -17,11 +17,7 @@ const services = [
   { title:"শিক্ষা উপকরণ", description:"শিক্ষার্থীদের প্রয়োজনীয় খাতা, কলম ও শিক্ষা সামগ্রী।", image:"https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" }
 ];
 
-const products = [
-  { title:"কম্পিউটার এক্সেসরিজ", description:"কিবোর্ড, মাউস ও প্রয়োজনীয় কম্পিউটার সামগ্রী।", image:"https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80" },
-  { title:"অডিও এক্সেসরিজ", description:"হেডফোন, স্পিকার ও অন্যান্য এক্সেসরিজ।", image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" },
-  { title:"স্টেশনারি", description:"খাতা, কলম ও দৈনন্দিন শিক্ষা উপকরণ।", image:"https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" }
-];
+
 
 const galleryPhotos = [
   "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80",
