@@ -10,7 +10,8 @@ const backgroundPhotos = [
   "./3.jpeg",
   "./4.jpeg",
   "./5.jpeg",
-  "./2.jpeg"
+  "./2.jpeg",
+   "./gallery-original-720x1600.webp"
 ];
 
 // Services
@@ -38,7 +39,8 @@ const galleryPhotos = [
   "./3.jpeg",
   "./4.jpeg",
   "./5.jpeg",
-  "./2.jpeg"
+  "./2.jpeg",
+   "./gallery-original-720x1600.webp"
 ];
 
 /* =========================
