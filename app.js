@@ -5,8 +5,8 @@
    ========================= */
 
 const backgroundPhotos = [
-  "1.jpeg",
-  "3.jpeg",
+  "./1.jpeg",
+  "./3.jpeg",
   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1900&q=85",
   "https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1900&q=85"
 ];
@@ -20,8 +20,8 @@ const services = [
 
 
 const galleryPhotos = [
-  "1.jpeg",
-  "3.jpeg",
+  "./1.jpeg",
+  "./3.jpeg",
   "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=80",
   "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80"
 ];
