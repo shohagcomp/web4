@@ -9,7 +9,7 @@ const backgroundPhotos = [
   "./1.jpeg",
   "./3.jpeg",
   "./4.jpeg",
-  "https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1900&q=85"
+  "./5.jpeg"
 ];
 
 // Services
@@ -36,7 +36,7 @@ const galleryPhotos = [
   "./1.jpeg",
   "./3.jpeg",
   "./4.jpeg",
-  "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80"
+  "./5.jpeg"
 ];
 
 /* =========================
