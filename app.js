@@ -11,7 +11,7 @@ const backgroundPhotos = [
   "./4.jpeg",
   "./5.jpeg",
   "./2.jpeg",
-   "./gallery-original-720x1600.webp"
+   "./WhatsApp Image 2026-12-27 at 9.10.22 PM.jpeg"
 ];
 
 // Services
@@ -40,7 +40,7 @@ const galleryPhotos = [
   "./4.jpeg",
   "./5.jpeg",
   "./2.jpeg",
-   "./gallery-original-720x1600.webp"
+   "./WhatsApp Image 2026-12-27 at 9.10.22 PM.jpeg"
 ];
 
 /* =========================
